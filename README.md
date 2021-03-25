@@ -33,7 +33,7 @@
 
 **Flower** to check celery workerks states [localhost:5555](http://localhost:5555/)
 
-**[Localstack](https://github.com/localstack/localstack)** local AWS cloud stack to mock S3 blob storage provider [localhost:4572](http://localhost:4572/)
+**[Localstack](https://github.com/localstack/localstack)** local AWS cloud stack to mock S3 blob storage provider [localhost:4566](http://localhost:4566/)
 
 #### Result files
 

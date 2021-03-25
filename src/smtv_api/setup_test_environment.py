@@ -7,7 +7,7 @@ def pytest_configure(config: dict) -> None:
 
 def setup() -> None:
     os.environ['AIRFLOW_API_ROOT_URL'] = 'http://test-airflow/api/experimental/'
-    os.environ['API_DATABASE_URL'] = 'postgres://postgres:postgres@postgres:5432/postgres'
+    os.environ['API_DATABASE_URL'] = 'postgresql://postgres:postgres@postgres:5432/postgres'
 
     os.environ['S3_ENDPOINT_URL'] = 'http://localhost:5000/'
     os.environ['S3_BUCKET'] = 'test-bucket'
